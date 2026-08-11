@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "keyswitches.pretty-2.1")(type "KiCad")(uri "${KIPRJMOD}/libraries/keyswitches.pretty")(options "")(descr "Local keyboard switch footprints"))
+  (lib (name "Keebio-Parts")(type "KiCad")(uri "${KIPRJMOD}/libraries/Keebio-Parts.pretty")(options "")(descr "Local rotary encoder footprint"))
+)

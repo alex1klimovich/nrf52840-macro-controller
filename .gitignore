@@ -1,0 +1,9 @@
+.DS_Store
+*.kicad_prl
+*.kicad_sch-bak
+*-backups/
+_autosave-*
+build/
+*.uf2
+*.hex
+*.bin
