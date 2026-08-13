@@ -74,6 +74,14 @@ The PCB is built around a Raytac MDBT50Q nRF52840 module and includes:
 
 ![Populated custom PCB](docs/images/assembled-pcb.png)
 
+### Current nRF52840 schematic
+
+The schematic below is exported from the checked-in KiCad source. It shows the Raytac MDBT50Q nRF52840 module, USB interface, battery charging and protection, haptic driver, key matrix, RGB LEDs, OLED I²C interface, rotary encoder, and side buttons.
+
+[![nRF52840 controller schematic](docs/images/nrf52840-schematic.png)](docs/schematics/nrf52840-controller-schematic.pdf)
+
+The original project directory retained an older `ESP32_MCU-KEYBOARD_1.0` filename, but the current electrical design is the nRF52840 board shown above. The repository uses the clearer `MacroController` filenames for the editable KiCad sources.
+
 ## Firmware
 
 The firmware separates input scanning, persistent state, output routing, and UI work. Input events move through an RTOS queue, while the state manager owns profiles and settings and the output engine handles HID, BLE, and haptic behavior.
@@ -108,15 +116,21 @@ Required Arduino libraries include Adafruit TinyUSB, Adafruit Bluefruit nRF52, A
 
 The repository includes editable KiCad schematic and board sources as well as the fabrication package used for the prototype: Gerbers, BOM, and component placement data.
 
-| Top render | Bottom render |
+| Current nRF52840 top assembly | Current nRF52840 bottom assembly |
 |---|---|
-| ![Top PCB render](docs/images/pcb-top-render.jpg) | ![Bottom PCB render](docs/images/pcb-bottom-render.jpg) |
+| ![Top assembly view with encoder, OLED, and eight switches](docs/images/pcb-assembly-top.png) | ![Bottom assembly view with Raytac module, USB-C, power circuitry, RGB LEDs, and hot-swap sockets](docs/images/pcb-assembly-bottom.png) |
+
+| Front copper and placement | Back copper and placement |
+|---|---|
+| ![Front routing view](docs/images/pcb-routing-front.png) | ![Back routing view](docs/images/pcb-routing-back.png) |
 
 Before ordering another revision, KiCad ERC/DRC should be rerun and the generated manufacturing files reviewed against the selected component revisions. A historical DRC report was intentionally omitted because it predates the latest board edit and is not evidence of the current design state.
 
 ## Mechanical design
 
 The mechanical folder contains the Blender enclosure model and STEP assembly developed around the PCB, switches, encoder, display, and connector access. The photographed unit is an exposed functional prototype; the current enclosure CAD has not yet been integrated into the pictured test unit.
+
+![Enclosure CAD around the current nRF52840 PCB assembly](docs/images/enclosure-cad.png)
 
 ## Hardware bring-up and debugging
 
@@ -148,7 +162,8 @@ Current work is focused on findings from digital-art workflow testing, enclosure
 | [`hardware/kicad/`](hardware/kicad/) | KiCad schematic, PCB, local footprints, and board STEP export |
 | [`hardware/production/`](hardware/production/) | Fabrication Gerbers, BOM, and component placement file |
 | [`mechanical/`](mechanical/) | Blender enclosure model and STEP assembly |
-| [`docs/images/`](docs/images/) | Prototype photos and board renders |
+| [`docs/images/`](docs/images/) | Prototype photos, current nRF52840 schematic preview, PCB views, and enclosure CAD |
+| [`docs/schematics/`](docs/schematics/) | Readable PDF export of the current nRF52840 schematic |
 
 ## Use
 

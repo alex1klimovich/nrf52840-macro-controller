@@ -10886,7 +10886,7 @@
 			(uuid "6ccabfc7-c73f-40ad-adca-eca51744545c")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "C5")
 					(unit 1)
@@ -11778,7 +11778,7 @@
 			(uuid "7dfae9be-eb66-47e9-8fdf-bc225c6632bd")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "#PWR02")
 					(unit 1)
@@ -11937,7 +11937,7 @@
 			(uuid "5d347e5a-86a0-4b7d-bc90-a17a00b948da")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "#PWR033")
 					(unit 1)
@@ -12417,7 +12417,7 @@
 			(uuid "00093be8-f6a6-4d3d-ae28-1fb32acdbc76")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "#PWR053")
 					(unit 1)
@@ -12504,7 +12504,7 @@
 			(uuid "52452d14-83f0-44d6-9f2e-30ecec903a31")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "C6")
 					(unit 1)
@@ -12788,7 +12788,7 @@
 			(uuid "93cb7737-b570-4df7-83e0-c03387294f01")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "#PWR034")
 					(unit 1)
@@ -13599,7 +13599,7 @@
 			(uuid "daa8f384-e1f0-485c-adc3-bf2d182a6893")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "R4")
 					(unit 1)
@@ -16695,7 +16695,7 @@
 			(uuid "50497dcc-222b-4fbe-a231-89e013969c72")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "C7")
 					(unit 1)
@@ -17863,7 +17863,7 @@
 			(uuid "b809648d-0556-46e5-98fd-34f71d0e7cbc")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "C1")
 					(unit 1)
@@ -18146,7 +18146,7 @@
 			(uuid "4642bf0a-6a0d-48ab-9dc3-dce0e127a553")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "#PWR037")
 					(unit 1)
@@ -19250,7 +19250,7 @@
 			(uuid "6c9f97b7-b4a1-4e81-8423-773e24c5b91a")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "C11")
 					(unit 1)
@@ -19818,7 +19818,7 @@
 			(uuid "a76033ba-a4ae-4259-8eae-192cbf35801f")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "#PWR028")
 					(unit 1)
@@ -21877,7 +21877,7 @@
 			(uuid "dfe085bf-688e-4bae-9056-b7ba2510c9bc")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "R5")
 					(unit 1)
@@ -22073,7 +22073,7 @@
 			(uuid "522ec270-c6dd-4ea4-aa4c-633c73251d56")
 		)
 		(instances
-			(project "ESP32_MCU-KEYBOARD_1.0"
+			(project "MacroController"
 				(path "/ca9e0c85-898d-4bc3-bfb1-73191f5192f6"
 					(reference "#PWR072")
 					(unit 1)

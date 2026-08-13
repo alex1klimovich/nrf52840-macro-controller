@@ -610,7 +610,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ESP32_MCU-KEYBOARD_1.0.kicad_pro",
+    "filename": "MacroController.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -665,7 +665,7 @@
   },
   "pcbnew": {
     "last_paths": {
-      "gencad": "ESP32_MCU-KEYBOARD_1.0.cad",
+      "gencad": "MacroController.cad",
       "idf": "",
       "netlist": "",
       "plot": "../../Documents/Personal/Personal Projects/PCBs/MacroControllerFinal/PCB/",
